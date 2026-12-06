@@ -1,8 +1,5 @@
 package net.okocraft.sleepingvote;
 
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
 import org.bukkit.World;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
@@ -12,6 +9,10 @@ import org.bukkit.entity.Player;
 import org.bukkit.util.StringUtil;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
 
 public class SleepingVoteCommand implements CommandExecutor, TabCompleter {
 

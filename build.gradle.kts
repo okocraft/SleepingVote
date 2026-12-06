@@ -1,23 +1,19 @@
 plugins {
-    alias(libs.plugins.jcommon)
-    alias(libs.plugins.bundler)
+    alias(libs.plugins.paperPlugin)
 }
 
 group = "net.okocraft.sleepingvote"
 version = "1.0"
 
-jcommon {
-    javaVersion = JavaVersion.VERSION_25
-
-    setupPaperRepository()
-
-    commonDependencies {
-        implementation(libs.mcmsgdef)
-        compileOnlyApi(libs.paper)
-    }
+repositories {
+    mavenCentral()
 }
 
-bundler {
-    copyToRootBuildDirectory("SleepingVote-${project.version}")
-    replacePluginVersionForBukkit(project.version)
+paperPlugin {
+    paper(libs.paper)
+    jarName = "SleepingVote-${project.version}"
+}
+
+dependencies {
+    implementation(libs.mcmsgdef)
 }
